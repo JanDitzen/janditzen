@@ -1,6 +1,6 @@
 # Welcome 
 
-I am an Assistant Professor (RTD-A) at the Free University of Bozen-Bolzano, Bolzano, Italy. 
+I am an Assistant Professor in Data Science at the Department of Data Science and Analytics at BI Norwegian Business School.
 
 My research interests are in the field of Applied Econometrics with a focus on Panel-Time Series and Spatial Econometrics and Growth Empirics. I have also an interest in Growth Theory, Simulation Studies and the implementation of econometric methods into statistical software. 
 
